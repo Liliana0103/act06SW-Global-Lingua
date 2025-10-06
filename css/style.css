@@ -1,0 +1,165 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #b8e5ef;
+  color: #fff8f8;
+  margin: 0;
+}
+
+/* --- ENCABEZADO --- */
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #44e9af;
+  color: white;
+  padding: 10px 20px;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+  border-radius: 10px;
+}
+
+h1{
+  font-size: 1.5em;
+}
+
+header {
+  background-color: #44e9af;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+/* --- MENÚ --- */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+section {
+  background-color: #a3d9e3;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  color: #ffffff;
+}
+
+.grupo{
+  display: block;
+  margin: 0 auto;
+  width: 600px;
+  border-radius: 10px;
+}
+
+.personas{
+   display: block;
+  margin: 0 auto;
+  width: 600px;
+  border-radius: 10px;
+}
+
+/* --- SECCIÓN DE VIDEOS --- */
+#videos {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#videos h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.VIDEOS {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.VIDEOS video {
+  width: 300px; /* puedes ajustar el tamaño */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* --- FORMULARIOS (para contacto) --- */
+sucursales{
+  background-color: #b8e5ef;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+input, textarea {
+  background-color: #ffffff;
+  color: #333;
+}
+
+button {
+  background-color: #44e9af;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #2fcf96;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+  background-color: #91c4cd;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
